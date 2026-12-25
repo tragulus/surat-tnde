@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Baca surat TNDE di iPhone, juga tanpa internet. Surat tersimpan di ponsel Anda sendiri.">
+<meta name="theme-color" content="#004F46">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'">
+<link rel="icon" href="app/icon-192.png">
+<link rel="apple-touch-icon" href="app/icon-180.png">
+<title>Surat TNDE untuk iPhone</title>
+<style>
+:root{--bg:#E6EBE3;--card:#F8FAF5;--ink:#18261E;--mute:#55645A;--line:#C6D1C4;--hijau:#004F46;--oker:#D6B43E}
+@media(prefers-color-scheme:dark){:root{--bg:#131715;--card:#1C221F;--ink:#E6ECE7;--mute:#9DAAA1;--line:#2D3631}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.55 system-ui,-apple-system,Roboto,sans-serif}
+.w{max-width:1040px;margin:0 auto;padding:0 24px}
+h1,h2{line-height:1.1;letter-spacing:-.025em;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,7vw,64px);font-weight:750}
+h2{font-size:clamp(26px,4vw,36px);font-weight:700}
+p{margin:0;max-width:34em}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--oker);outline-offset:3px}
+header{background:var(--hijau);color:#F1F5EF;overflow:hidden}
+header .w{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:end;padding-top:calc(56px + env(safe-area-inset-top))}
+.teks{padding-bottom:72px;align-self:center}
+.merek{display:flex;align-items:center;gap:12px;font-weight:650;margin-bottom:44px}
+.merek svg{width:34px;height:36px}
+.teks p{margin:20px 0 32px;font-size:20px;color:#CFDDD2}
+.tombol{display:inline-block;background:var(--oker);color:#1A1A1A;font-weight:650;text-decoration:none;padding:15px 26px;border-radius:12px}
+.tombol:hover{background:#E3C55C}
+.layar{height:520px;overflow:hidden;border:9px solid #00302A;border-bottom:0;border-radius:44px 44px 0 0;max-width:330px;width:100%;justify-self:center}
+.layar img{display:block;width:100%;height:auto}
+section{padding:72px 0}
+ol{list-style:none;counter-reset:n;margin:36px 0 0;padding:0;border-top:1px solid var(--line)}
+li{counter-increment:n;display:grid;grid-template-columns:52px 1fr 1.4fr;gap:8px 20px;padding:24px 0;border-bottom:1px solid var(--line)}
+li::before{content:counter(n);font-size:22px;font-weight:700;color:var(--mute)}
+li strong{font-size:20px;line-height:1.35}
+li p{color:var(--mute)}
+.data{background:var(--card)}
+.data .w{display:grid;grid-template-columns:1fr 1.4fr;gap:24px 48px}
+.data p+p{margin-top:16px}
+footer{padding:36px 0 calc(48px + env(safe-area-inset-bottom));font-size:16px;color:var(--mute)}
+@media(max-width:760px){
+ header .w,.data .w{grid-template-columns:1fr}
+ header .w{gap:0;padding-top:calc(28px + env(safe-area-inset-top))}
+ .teks{padding-bottom:44px}.merek{margin-bottom:32px}.layar{height:400px;max-width:290px}
+ section{padding:56px 0}li{grid-template-columns:36px 1fr}li p{grid-column:2}
+}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <div class="teks">
+    <div class="merek"><svg viewBox="8 6 80 84" aria-hidden="true"><rect x="18" y="8" width="60" height="66" rx="5" fill="#fff"/><path d="M28 22h40M28 33h40M28 44h20" stroke="#004F46" stroke-width="3.5" stroke-linecap="round"/><circle cx="62" cy="50" r="7" fill="none" stroke="#B23A2E" stroke-width="3.5"/><path d="M8 50v32a6 6 0 0 0 6 6h68a6 6 0 0 0 6-6V50L48 74z" fill="#D6B43E"/></svg>Surat TNDE</div>
+    <h1>Surat TNDE Anda, di iPhone</h1>
+    <p>Cari, saring, dan tandai surat dinas, juga saat tidak ada internet.</p>
+    <a class="tombol" href="app/">Buka aplikasi</a>
+  </div>
+  <div class="layar"><img src="layar.png" width="786" height="1704" alt="Daftar surat di aplikasi Surat TNDE, berisi data contoh"></div>
+</div></header>
+<main>
+<section><div class="w">
+  <h2>Cara memasang</h2>
+  <ol>
+    <li><strong>Pasang di Layar Utama</strong><p>Buka <a href="app/">aplikasinya</a> di Safari, ketuk Bagikan, lalu Tambah ke Layar Utama. Selanjutnya buka dari ikon itu, bukan dari Safari.</p></li>
+    <li><strong>Ekspor dari Android</strong><p>Di Surat TNDE Android, buka Menu, lalu Data dan ekspor, lalu Ekspor untuk iPhone. Kirim berkasnya ke iPhone Anda sendiri.</p></li>
+    <li><strong>Impor di iPhone</strong><p>Buka Surat TNDE, ketuk Impor data, lalu pilih berkas tadi. Ulangi langkah 2 dan 3 bila ada surat baru.</p></li>
+  </ol>
+</div></section>
+<section class="data"><div class="w">
+  <h2>Surat tetap di ponsel Anda</h2>
+  <div><p>Berkas yang diimpor dibaca dan disimpan di iPhone itu saja, tidak diunggah ke situs ini. Aplikasi ini hanya membaca, jadi tidak bisa membuat atau mengirim surat.</p>
+  <p>iPhone tidak mengambil surat langsung dari TNDE. PDF juga tidak ikut dalam berkas ekspor; tombol Buka di TNDE membukanya di situs resmi.</p></div>
+</div></section>
+</main>
+<footer><div class="w"><p>Buatan pribadi Tragulus Workshop, bukan aplikasi resmi BRIN.</p></div></footer>
+</body>
+</html>
