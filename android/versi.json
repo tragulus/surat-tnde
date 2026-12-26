@@ -1,7 +1,7 @@
 {
- "kode": 25,
- "versi": "2.8.1",
- "berkas": "surat-tnde-2.8.1.apk",
- "sha256": "211a58b839e6b92386b17fc20e2df0d9df313bc51cd0af316d808a5fd7f000f9",
- "catatan": "PDF di Disposisi diperbaiki."
+ "kode": 26,
+ "versi": "2.9.0",
+ "berkas": "surat-tnde-2.9.0.apk",
+ "sha256": "04bf6e2ec79533806af1b736e2c7c9ae7cc24025d88e29c3995824741d742a00",
+ "catatan": "Ringkasan yang baru tampil setelah tiap pembaruan."
 }
