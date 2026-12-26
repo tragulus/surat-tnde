@@ -1,7 +1,7 @@
 {
- "kode": 10,
- "versi": "2.3.1",
- "berkas": "surat-tnde-2.3.1.apk",
- "sha256": "beb5bb37334ccca72c597f0aa1c594e67a6219abe64f8de3f49f7a1aafa37eb4",
- "catatan": "Pembaruan otomatis dan palet warna baru."
+ "kode": 13,
+ "versi": "2.3.4",
+ "berkas": "surat-tnde-2.3.4.apk",
+ "sha256": "012b9aae56c446c9f408234f990a22c4e2a82be5250b5300fe61b26de1a42d88",
+ "catatan": "Login lebih lancar setelah kata sandi diterima."
 }
