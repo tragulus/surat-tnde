@@ -41,6 +41,12 @@ li::before{content:counter(n);font-size:22px;font-weight:700;color:var(--mute)}
 li strong{font-size:20px;line-height:1.35}
 li p{color:var(--mute)}
 .data{background:var(--card)}
+.lihat{padding-bottom:0}
+.galeri{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:36px}
+figure{margin:0}
+figure img{display:block;width:100%;height:auto;border-radius:22px;border:1px solid var(--line)}
+figcaption{margin-top:14px;font-size:16px;line-height:1.45;color:var(--mute)}
+figcaption strong{display:block;font-size:18px;color:var(--ink)}
 dl{display:grid;grid-template-columns:1fr 1fr;gap:32px 56px;margin:36px 0 0}
 dt{font-size:20px;font-weight:700;line-height:1.35}
 dd{margin:6px 0 0;color:var(--mute);max-width:34em}
@@ -50,7 +56,8 @@ footer{padding:36px 0 calc(48px + env(safe-area-inset-bottom));font-size:16px;co
  header .w,dl{grid-template-columns:1fr}
  header .w{gap:0;padding-top:calc(28px + env(safe-area-inset-top))}
  .teks{padding-bottom:44px}.merek{margin-bottom:32px}.layar{height:400px;max-width:290px}
- section{padding:56px 0}li{grid-template-columns:36px 1fr}li p{grid-column:2}
+ .galeri{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(66vw,260px);gap:16px;overflow-x:auto;scroll-snap-type:x proximity;margin:28px -24px 0;padding:0 24px 12px}figure{scroll-snap-align:center}
+ section{padding:56px 0}.lihat{padding-bottom:0}li{grid-template-columns:36px 1fr}li p{grid-column:2}
 }
 </style>
 </head>
@@ -60,12 +67,21 @@ footer{padding:36px 0 calc(48px + env(safe-area-inset-bottom));font-size:16px;co
     <div class="merek"><svg viewBox="8 6 80 84" aria-hidden="true"><rect x="18" y="8" width="60" height="66" rx="5" fill="#fff"/><path d="M28 22h40M28 33h40M28 44h20" stroke="#004F46" stroke-width="3.5" stroke-linecap="round"/><circle cx="62" cy="50" r="7" fill="none" stroke="#B23A2E" stroke-width="3.5"/><path d="M8 50v32a6 6 0 0 0 6 6h68a6 6 0 0 0 6-6V50L48 74z" fill="#D6B43E"/></svg>Surat TNDE</div>
     <h1>Baca surat TNDE BRIN di ponsel</h1>
     <p>Cari surat dinas dan disposisi, buka PDF-nya, dan terima pemberitahuan saat ada surat baru. Surat yang sudah tersimpan bisa dibaca tanpa internet.</p>
-    <a class="tombol" href="android/surat-tnde-2.3.4.apk" download>Unduh untuk Android</a>
-    <p class="versi">Versi 2.3.4, 85 KB, untuk Android 8 ke atas</p>
+    <a class="tombol" href="android/surat-tnde-2.4.0.apk" download>Unduh untuk Android</a>
+    <p class="versi">Versi 2.4.0, 89 KB, untuk Android 8 ke atas</p>
   </div>
   <div class="layar"><img src="layar.png" width="786" height="1704" alt="Daftar surat di aplikasi Surat TNDE, berisi data contoh"></div>
 </div></header>
 <main>
+<section class="lihat"><div class="w">
+  <h2>Tampilannya</h2>
+  <div class="galeri" tabindex="0" role="group" aria-label="Tangkapan layar aplikasi">
+    <figure><img src="s-daftar.png" width="629" height="1363" loading="lazy" alt="Daftar surat: Cari, saring, dan lihat mana yang belum dibaca."><figcaption><strong>Daftar surat</strong>Cari, saring, dan lihat mana yang belum dibaca.</figcaption></figure>
+    <figure><img src="s-surat.png" width="629" height="1363" loading="lazy" alt="Isi surat: PDF terbuka langsung, bisa dibagikan atau disimpan."><figcaption><strong>Isi surat</strong>PDF terbuka langsung, bisa dibagikan atau disimpan.</figcaption></figure>
+    <figure><img src="s-tema.png" width="629" height="1363" loading="lazy" alt="Pilihan warna: Sepuluh tema, dari yang tenang sampai yang ceria."><figcaption><strong>Pilihan warna</strong>Sepuluh tema, dari yang tenang sampai yang ceria.</figcaption></figure>
+    <figure><img src="s-gelap.png" width="629" height="1363" loading="lazy" alt="Mode gelap: Nyaman dibaca malam hari."><figcaption><strong>Mode gelap</strong>Nyaman dibaca malam hari.</figcaption></figure>
+  </div>
+</div></section>
 <section><div class="w">
   <h2>Cara memasang</h2>
   <ol>
