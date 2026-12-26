@@ -1,7 +1,7 @@
 {
- "kode": 24,
- "versi": "2.8.0",
- "berkas": "surat-tnde-2.8.0.apk",
- "sha256": "1dcae83f2a4735f1ebf583c0e34dc0834e5f9e0fd07f92a8f51c55320396463c",
- "catatan": "Tab Disposisi kini memakai menu Disposisi TNDE lengkap dengan isinya, dan notifikasi bergaya email."
+ "kode": 25,
+ "versi": "2.8.1",
+ "berkas": "surat-tnde-2.8.1.apk",
+ "sha256": "211a58b839e6b92386b17fc20e2df0d9df313bc51cd0af316d808a5fd7f000f9",
+ "catatan": "PDF di Disposisi diperbaiki."
 }
