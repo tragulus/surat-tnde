@@ -1,7 +1,7 @@
 {
- "kode": 19,
- "versi": "2.7.0",
- "berkas": "surat-tnde-2.7.0.apk",
- "sha256": "7f51e118d94a9ed66d44bb8b9aae47e33cf457501909ef38240a57d8956ec566",
- "catatan": "Penerima surat dan tembusan tampil di bawah pengirim; ketuk untuk melihat semua nama."
+ "kode": 20,
+ "versi": "2.7.1",
+ "berkas": "surat-tnde-2.7.1.apk",
+ "sha256": "ac0fb2c258de7d3f20286a412d5e95b79c2ab997372a85d329392915295b7aca",
+ "catatan": "Daftar penerima diperbaiki, lengkap dengan siapa yang sudah membaca."
 }
