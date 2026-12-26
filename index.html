@@ -3,12 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Baca surat TNDE di iPhone, juga tanpa internet. Surat tersimpan di ponsel Anda sendiri.">
+<meta name="description" content="Aplikasi Android untuk membaca surat dinas dari TNDE BRIN, juga tanpa internet. Buatan pribadi, bukan aplikasi resmi BRIN.">
 <meta name="theme-color" content="#004F46">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'">
-<link rel="icon" href="app/icon-192.png">
-<link rel="apple-touch-icon" href="app/icon-180.png">
-<title>Surat TNDE untuk iPhone</title>
+<link rel="icon" href="ikon.png">
+<meta property="og:title" content="Surat TNDE untuk Android">
+<meta property="og:description" content="Membaca surat dinas dari TNDE BRIN di ponsel, juga tanpa internet.">
+<title>Surat TNDE untuk Android</title>
 <style>
 :root{--bg:#E6EBE3;--card:#F8FAF5;--ink:#18261E;--mute:#55645A;--line:#C6D1C4;--hijau:#004F46;--oker:#D6B43E}
 @media(prefers-color-scheme:dark){:root{--bg:#131715;--card:#1C221F;--ink:#E6ECE7;--mute:#9DAAA1;--line:#2D3631}}
@@ -30,6 +31,7 @@ header .w{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:end
 .teks p{margin:20px 0 32px;font-size:20px;color:#CFDDD2}
 .tombol{display:inline-block;background:var(--oker);color:#1A1A1A;font-weight:650;text-decoration:none;padding:15px 26px;border-radius:12px}
 .tombol:hover{background:#E3C55C}
+.teks .versi{margin:14px 0 0;font-size:16px}
 .layar{height:520px;overflow:hidden;border:9px solid #00302A;border-bottom:0;border-radius:44px 44px 0 0;max-width:330px;width:100%;justify-self:center}
 .layar img{display:block;width:100%;height:auto}
 section{padding:72px 0}
@@ -39,11 +41,13 @@ li::before{content:counter(n);font-size:22px;font-weight:700;color:var(--mute)}
 li strong{font-size:20px;line-height:1.35}
 li p{color:var(--mute)}
 .data{background:var(--card)}
-.data .w{display:grid;grid-template-columns:1fr 1.4fr;gap:24px 48px}
-.data p+p{margin-top:16px}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:32px 56px;margin:36px 0 0}
+dt{font-size:20px;font-weight:700;line-height:1.35}
+dd{margin:6px 0 0;color:var(--mute);max-width:34em}
+.jaga{margin-top:40px;padding-top:24px;border-top:1px solid var(--line);max-width:none}
 footer{padding:36px 0 calc(48px + env(safe-area-inset-bottom));font-size:16px;color:var(--mute)}
 @media(max-width:760px){
- header .w,.data .w{grid-template-columns:1fr}
+ header .w,dl{grid-template-columns:1fr}
  header .w{gap:0;padding-top:calc(28px + env(safe-area-inset-top))}
  .teks{padding-bottom:44px}.merek{margin-bottom:32px}.layar{height:400px;max-width:290px}
  section{padding:56px 0}li{grid-template-columns:36px 1fr}li p{grid-column:2}
@@ -54,9 +58,10 @@ footer{padding:36px 0 calc(48px + env(safe-area-inset-bottom));font-size:16px;co
 <header><div class="w">
   <div class="teks">
     <div class="merek"><svg viewBox="8 6 80 84" aria-hidden="true"><rect x="18" y="8" width="60" height="66" rx="5" fill="#fff"/><path d="M28 22h40M28 33h40M28 44h20" stroke="#004F46" stroke-width="3.5" stroke-linecap="round"/><circle cx="62" cy="50" r="7" fill="none" stroke="#B23A2E" stroke-width="3.5"/><path d="M8 50v32a6 6 0 0 0 6 6h68a6 6 0 0 0 6-6V50L48 74z" fill="#D6B43E"/></svg>Surat TNDE</div>
-    <h1>Surat TNDE Anda, di iPhone</h1>
-    <p>Cari, saring, dan tandai surat dinas, juga saat tidak ada internet.</p>
-    <a class="tombol" href="app/">Buka aplikasi</a>
+    <h1>Baca surat TNDE BRIN di ponsel</h1>
+    <p>Cari surat dinas dan disposisi, buka PDF-nya, dan terima pemberitahuan saat ada surat baru. Surat yang sudah tersimpan bisa dibaca tanpa internet.</p>
+    <a class="tombol" href="android/surat-tnde-2.3.4.apk" download>Unduh untuk Android</a>
+    <p class="versi">Versi 2.3.4, 85 KB, untuk Android 8 ke atas</p>
   </div>
   <div class="layar"><img src="layar.png" width="786" height="1704" alt="Daftar surat di aplikasi Surat TNDE, berisi data contoh"></div>
 </div></header>
@@ -64,15 +69,22 @@ footer{padding:36px 0 calc(48px + env(safe-area-inset-bottom));font-size:16px;co
 <section><div class="w">
   <h2>Cara memasang</h2>
   <ol>
-    <li><strong>Pasang di Layar Utama</strong><p>Buka <a href="app/">aplikasinya</a> di Safari, ketuk Bagikan, lalu Tambah ke Layar Utama. Selanjutnya buka dari ikon itu, bukan dari Safari.</p></li>
-    <li><strong>Ekspor dari Android</strong><p>Di Surat TNDE Android, buka Menu, lalu Data dan ekspor, lalu Ekspor untuk iPhone. Kirim berkasnya ke iPhone Anda sendiri.</p></li>
-    <li><strong>Impor di iPhone</strong><p>Buka Surat TNDE, ketuk Impor data, lalu pilih berkas tadi. Ulangi langkah 2 dan 3 bila ada surat baru.</p></li>
+    <li><strong>Unduh dan buka berkasnya</strong><p>Ketuk Unduh untuk Android, lalu buka berkas APK dari pemberitahuan atau folder Unduhan.</p></li>
+    <li><strong>Izinkan pemasangan</strong><p>Android bertanya karena aplikasi ini tidak diambil dari Play Store. Izinkan peramban Anda memasang aplikasi, lalu ketuk Pasang.</p></li>
+    <li><strong>Masuk dengan akun BRIN</strong><p>Halaman masuk yang muncul adalah halaman resmi BRIN SSO. Setelah masuk, daftar surat diambil sendiri.</p></li>
   </ol>
 </div></section>
 <section class="data"><div class="w">
-  <h2>Surat tetap di ponsel Anda</h2>
-  <div><p>Berkas yang diimpor dibaca dan disimpan di iPhone itu saja, tidak diunggah ke situs ini. Aplikasi ini hanya membaca, jadi tidak bisa membuat atau mengirim surat.</p>
-  <p>iPhone tidak mengambil surat langsung dari TNDE. PDF juga tidak ikut dalam berkas ekspor; tombol Buka di TNDE membukanya di situs resmi.</p></div>
+  <h2>Bagaimana data Anda dijaga</h2>
+  <dl>
+    <div><dt>Salinan surat hanya di ponsel Anda</dt><dd>Surat dan PDF diambil langsung dari TNDE lewat sambungan terenkripsi, tanpa server perantara. Pembuat aplikasi tidak menerima atau bisa melihat surat Anda.</dd></div>
+    <div><dt>Kata sandi tidak dibaca aplikasi</dt><dd>Anda mengetiknya di halaman resmi BRIN SSO. Yang tersimpan hanya sesi login, seperti di peramban, dan bisa dihapus lewat Menu, lalu Keluar.</dd></div>
+    <div><dt>Hanya membaca</dt><dd>Aplikasi hanya mengambil dan menampilkan surat. Tidak ada surat yang dibuat, dikirim, didisposisi, atau ditandatangani atas nama Anda.</dd></div>
+    <div><dt>Izin secukupnya</dt><dd>Internet, pemberitahuan, pemeriksaan berkala, dan memasang pembaruan. Aplikasi tidak meminta akses kontak, lokasi, kamera, mikrofon, atau berkas Anda.</dd></div>
+    <div><dt>Tanpa iklan dan pelacak</dt><dd>Selain BRIN, aplikasi hanya menghubungi GitHub untuk mengecek versi baru, tanpa mengirim data surat. Pembaruan dengan tanda tangan berbeda ditolak Android.</dd></div>
+    <div><dt>Tidak ikut cadangan awan</dt><dd>Surat tidak masuk ke cadangan otomatis ponsel. Hapus kapan saja dari Menu, atau dengan menghapus aplikasinya.</dd></div>
+  </dl>
+  <p class="jaga">Siapa pun yang bisa membuka ponsel Anda juga bisa membuka surat di dalamnya, jadi pakailah kunci layar. Unduh aplikasi ini hanya dari halaman ini.</p>
 </div></section>
 </main>
 <footer><div class="w"><p>Buatan pribadi Tragulus Workshop, bukan aplikasi resmi BRIN.</p></div></footer>
