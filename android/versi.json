@@ -1,7 +1,7 @@
 {
- "kode": 20,
- "versi": "2.7.1",
- "berkas": "surat-tnde-2.7.1.apk",
- "sha256": "ac0fb2c258de7d3f20286a412d5e95b79c2ab997372a85d329392915295b7aca",
- "catatan": "Daftar penerima diperbaiki, lengkap dengan siapa yang sudah membaca."
+ "kode": 21,
+ "versi": "2.7.2",
+ "berkas": "surat-tnde-2.7.2.apk",
+ "sha256": "f601fe32e90a8fd5c7c75e8abd4e9a9bf243b20c17cc15b1c3917dec64acf291",
+ "catatan": "Huruf lebih formal dan perihal panjang diringkas."
 }
