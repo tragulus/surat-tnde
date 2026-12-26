@@ -1,7 +1,7 @@
 {
- "kode": 17,
- "versi": "2.6.0",
- "berkas": "surat-tnde-2.6.0.apk",
- "sha256": "be9214d6c6d4d0f41eef124fd9f0b8b32d6b7633439af11845f77d2d4d88286d",
- "catatan": "Isi disposisi tampil saat surat dibuka, dan saringan bulan di Disposisi diperbaiki."
+ "kode": 18,
+ "versi": "2.6.1",
+ "berkas": "surat-tnde-2.6.1.apk",
+ "sha256": "78095ee54771e8803c17cd5755ae40ea88792349ff42626b7c84714bf5d572bd",
+ "catatan": "Filter sekarang berupa tiga dropdown: tahun, bulan, dan jenis surat."
 }
