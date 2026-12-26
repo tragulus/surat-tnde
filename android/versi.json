@@ -1,7 +1,7 @@
 {
- "kode": 22,
- "versi": "2.7.3",
- "berkas": "surat-tnde-2.7.3.apk",
- "sha256": "a46d2860bd6f90b570f7c9e5db474fb18429866eb63098c293e26b4afb7ae79d",
- "catatan": "Bilah bawah tidak ikut bergerak saat daftar ditarik."
+ "kode": 23,
+ "versi": "2.7.4",
+ "berkas": "surat-tnde-2.7.4.apk",
+ "sha256": "07a95cf4ffeeeaab50816a56f654aaf3b087a45ff5e5953340de60f7b1aed98d",
+ "catatan": "Perbaikan pembacaan menu Disposisi TNDE."
 }
