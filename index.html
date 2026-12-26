@@ -7,9 +7,9 @@
 <meta name="theme-color" content="#004F46">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'">
 <link rel="icon" href="ikon.png">
-<meta property="og:title" content="Surat TNDE untuk Android">
+<meta property="og:title" content="Cek TNDE untuk Android">
 <meta property="og:description" content="Membaca surat dinas dari TNDE BRIN di ponsel, juga tanpa internet.">
-<title>Surat TNDE untuk Android</title>
+<title>Cek TNDE untuk Android</title>
 <style>
 :root{--bg:#E6EBE3;--card:#F8FAF5;--ink:#18261E;--mute:#55645A;--line:#C6D1C4;--hijau:#004F46;--oker:#D6B43E}
 @media(prefers-color-scheme:dark){:root{--bg:#131715;--card:#1C221F;--ink:#E6ECE7;--mute:#9DAAA1;--line:#2D3631}}
@@ -42,7 +42,7 @@ li strong{font-size:20px;line-height:1.35}
 li p{color:var(--mute)}
 .data{background:var(--card)}
 .lihat{padding-bottom:0}
-.galeri{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;margin-top:36px}
+.galeri{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:36px}
 figure{margin:0}
 figure img{display:block;width:100%;height:auto;border-radius:22px;border:1px solid var(--line)}
 figcaption{margin-top:14px;font-size:16px;line-height:1.45;color:var(--mute)}
@@ -64,20 +64,21 @@ footer{padding:36px 0 calc(48px + env(safe-area-inset-bottom));font-size:16px;co
 <body>
 <header><div class="w">
   <div class="teks">
-    <div class="merek"><svg viewBox="8 6 80 84" aria-hidden="true"><rect x="18" y="8" width="60" height="66" rx="5" fill="#fff"/><path d="M28 22h40M28 33h40M28 44h20" stroke="#004F46" stroke-width="3.5" stroke-linecap="round"/><circle cx="62" cy="50" r="7" fill="none" stroke="#B23A2E" stroke-width="3.5"/><path d="M8 50v32a6 6 0 0 0 6 6h68a6 6 0 0 0 6-6V50L48 74z" fill="#D6B43E"/></svg>Surat TNDE</div>
-    <h1>Baca surat TNDE BRIN di ponsel</h1>
-    <p>Cari surat dinas dan disposisi, buka PDF-nya, dan terima pemberitahuan saat ada surat baru. Surat yang sudah tersimpan bisa dibaca tanpa internet.</p>
-    <a class="tombol" href="android/surat-tnde-2.9.0.apk" download>Unduh untuk Android</a>
-    <p class="versi">Versi 2.9.0, 149 KB, untuk Android 8 ke atas</p>
+    <div class="merek"><svg viewBox="8 6 80 84" aria-hidden="true"><rect x="18" y="8" width="60" height="66" rx="5" fill="#fff"/><path d="M28 22h40M28 33h40M28 44h20" stroke="#004F46" stroke-width="3.5" stroke-linecap="round"/><circle cx="62" cy="50" r="7" fill="none" stroke="#B23A2E" stroke-width="3.5"/><path d="M8 50v32a6 6 0 0 0 6 6h68a6 6 0 0 0 6-6V50L48 74z" fill="#D6B43E"/></svg>Cek TNDE</div>
+    <h1>Cek surat dinas TNDE BRIN di ponsel</h1>
+    <p>Cari surat dinas, baca pesan disposisi beserta PDF-nya, dan terima pemberitahuan saat ada surat baru. Surat yang sudah tersimpan bisa dibaca tanpa internet.</p>
+    <a class="tombol" href="android/surat-tnde-2.10.0.apk" download>Unduh untuk Android</a>
+    <p class="versi">Versi 2.10.0, 149 KB, untuk Android 8 ke atas</p>
   </div>
-  <div class="layar"><img src="layar.png" width="629" height="1363" alt="Daftar surat di aplikasi Surat TNDE, berisi data contoh"></div>
+  <div class="layar"><img src="layar.png" width="629" height="1363" alt="Daftar surat di aplikasi Cek TNDE, berisi data contoh"></div>
 </div></header>
 <main>
 <section class="lihat"><div class="w">
   <h2>Tampilannya</h2>
   <div class="galeri" tabindex="0" role="group" aria-label="Tangkapan layar aplikasi">
-    <figure><img src="s-daftar.png" width="629" height="1363" loading="lazy" alt="Daftar surat: Cari, saring, dan lihat mana yang belum dibaca."><figcaption><strong>Daftar surat</strong>Cari, saring, dan lihat mana yang belum dibaca.</figcaption></figure>
+    <figure><img src="s-disposisi.png" width="629" height="1363" loading="lazy" alt="Disposisi: pesan pimpinan, pemberi disposisi, asal surat, dan PDF-nya dalam satu layar"><figcaption><strong>Disposisi</strong>Pesan pimpinan, asal surat, dan PDF-nya dalam satu layar.</figcaption></figure>
     <figure><img src="s-surat.png" width="629" height="1363" loading="lazy" alt="Isi surat: PDF terbuka langsung, bisa dibagikan atau disimpan."><figcaption><strong>Isi surat</strong>PDF terbuka langsung, bisa dibagikan atau disimpan.</figcaption></figure>
+    <figure><img src="s-penerima.png" width="629" height="1363" loading="lazy" alt="Daftar penerima surat beserta siapa yang sudah membaca"><figcaption><strong>Penerima</strong>Lihat siapa saja yang menerima dan sudah membaca.</figcaption></figure>
     <figure><img src="s-filter.png" width="629" height="1363" loading="lazy" alt="Tiga dropdown filter: tahun, bulan, dan jenis surat"><figcaption><strong>Filter</strong>Pilih tahun, bulan, dan jenis surat.</figcaption></figure>
     <figure><img src="s-tema.png" width="629" height="1363" loading="lazy" alt="Pilihan warna: Sepuluh tema, dari yang tenang sampai yang ceria."><figcaption><strong>Pilihan warna</strong>Sepuluh tema, dari yang tenang sampai yang ceria.</figcaption></figure>
     <figure><img src="s-gelap.png" width="629" height="1363" loading="lazy" alt="Mode gelap: Nyaman dibaca malam hari."><figcaption><strong>Mode gelap</strong>Nyaman dibaca malam hari.</figcaption></figure>
