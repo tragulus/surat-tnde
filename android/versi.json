@@ -1,7 +1,7 @@
 {
- "kode": 27,
- "versi": "2.10.0",
- "berkas": "surat-tnde-2.10.0.apk",
- "sha256": "614c7190daac7c4aaced8f2106a829e6c03c5312c9dafc6eee2e012ddf6ad619",
- "catatan": "Nama aplikasi menjadi Cek TNDE, dan daftar penerima disposisi lebih rapi."
+ "kode": 28,
+ "versi": "2.11.0",
+ "berkas": "surat-tnde-2.11.0.apk",
+ "sha256": "532324562a9d220fdeb3feb1f3d3c26e855604a01f875441289beb2344dee060",
+ "catatan": "Angka di ikon aplikasi menunjukkan jumlah yang belum dibaca."
 }
