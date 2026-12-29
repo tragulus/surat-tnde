@@ -1,7 +1,7 @@
 {
- "kode": 31,
- "versi": "2.13.1",
- "berkas": "surat-tnde-2.13.1.apk",
- "sha256": "dc1b22f59fcb5efec966f19a101d8130a23e21668e6b56222940119d5d8967a1",
- "catatan": "Filter langsung muncul lagi saat daftar digulung ke atas."
+ "kode": 32,
+ "versi": "2.14.0",
+ "berkas": "surat-tnde-2.14.0.apk",
+ "sha256": "969ae8cabda61251e60845bca1ad939e3798f476010f2b62471dbabb6cdc59f2",
+ "catatan": "Ponsel berbunyi dan bergetar saat ada surat baru."
 }
