@@ -1,7 +1,7 @@
 {
- "kode": 30,
- "versi": "2.13.0",
- "berkas": "surat-tnde-2.13.0.apk",
- "sha256": "fb05c949af1cae0ff8d211ba1eda6a8d4d5da3188e909d4ffc0ff9379a952067",
- "catatan": "Tema lebih berwarna, dari kepala halaman sampai avatar."
+ "kode": 31,
+ "versi": "2.13.1",
+ "berkas": "surat-tnde-2.13.1.apk",
+ "sha256": "dc1b22f59fcb5efec966f19a101d8130a23e21668e6b56222940119d5d8967a1",
+ "catatan": "Filter langsung muncul lagi saat daftar digulung ke atas."
 }
