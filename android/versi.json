@@ -1,7 +1,7 @@
 {
- "kode": 29,
- "versi": "2.12.0",
- "berkas": "surat-tnde-2.12.0.apk",
- "sha256": "332c637d214028e3ea43451818488fa8f41c33be78915b94de21c55ee58ccbac",
- "catatan": "Tampilan baru yang lebih bersih, dengan tema dari warna satwa Indonesia."
+ "kode": 30,
+ "versi": "2.13.0",
+ "berkas": "surat-tnde-2.13.0.apk",
+ "sha256": "fb05c949af1cae0ff8d211ba1eda6a8d4d5da3188e909d4ffc0ff9379a952067",
+ "catatan": "Tema lebih berwarna, dari kepala halaman sampai avatar."
 }
